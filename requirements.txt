@@ -1,0 +1,22 @@
+# Core
+numpy
+pandas
+scikit-learn
+biopython
+
+# PyTorch stack (install versions compatible with your CUDA)
+torch
+torchaudio
+torchvision
+torch-geometric
+torcheval
+
+# Protein language models
+transformers
+sentencepiece
+
+# GraphGPS dependencies
+performer-pytorch
+
+# Optional experiment logging
+wandb

@@ -1,0 +1,31 @@
+Winning configuration
+
+Model:
+- mode: hybrid
+- seq_input: esm
+- local encoder: GINE
+- global encoder: Performer
+- graph_readout_mode: attn_dense_det
+- seq_fusion: concat
+- graph_fusion: concat
+
+Dims:
+- seq_dim: 768
+- esm_out_dim: 1024
+- graph_hidden: 768
+- graph_layers: 4
+- graph_heads: 8
+
+Optimization:
+- loss: huber(delta=1.0) + 0.25*MSE + 0.01*Pearson
+- lr: 6e-5
+- weight_decay: 5e-4
+- batch_size: 2
+- grad_accum_steps: 2
+- early_stop_patience: 12
+- best_metric: RMSE
+
+Data:
+- split: holdout (predefined), group column: cluster_id
+- val_ratio: 0.1
+- antigen interface crop: enabled (cutoff=6A)

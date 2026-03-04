@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+.DS_Store
+
+runs/
+wandb/
+*.out
+
+# local caches
+*.pt.tmp
+*.pth.tmp
+
+# large binaries
+checkpoints/**/*.pt
+datasets/**/*.pt
