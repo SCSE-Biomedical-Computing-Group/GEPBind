@@ -2,7 +2,7 @@
 
 GEPBind is a hybrid antibody-antigen affinity predictor for \(\Delta G\) regression that combines:
 - sequence representations from protein language models (winner uses ESM2), and
-- graph-based structural encoding (winner uses GINE + Performer).
+- graph-based structural encoding (GEPBind uses GINE + Performer).
 
 ## Included Contents
 
@@ -16,7 +16,7 @@ GEPBind is a hybrid antibody-antigen affinity predictor for \(\Delta G\) regress
   - `datasets/pairs_sabdab_clean_clustered75_noprune.csv`
   - `datasets/seq_natural.fasta`
   - `datasets/ABAG-DG/sabdab_clean/processed/data.pt`
-- Winner checkpoint and metadata:
+- GEPBind checkpoint and metadata:
   - `checkpoints/win75_hybrid_s6/checkpoint_best.pt`
   - `checkpoints/win75_hybrid_s6/test_metrics.json`
   - `checkpoints/win75_hybrid_s6/hparams.json`
