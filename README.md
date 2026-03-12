@@ -12,7 +12,7 @@ GEPBind is a hybrid antibody-antigen affinity predictor for \(\Delta G\) regress
   - `src/`
   - `graphgps/`
   - `mamba/`
-  - 
+    
 - Reproducibility data assets (75% clustered split):
   - `datasets/pairs_sabdab_clean_clustered75_noprune.csv`
   - `datasets/seq_natural.fasta`
